@@ -2,6 +2,10 @@
 
 A web-based Vehicle Service Management System built with **Java/JSP**, **HTML/CSS**, and **MySQL** (deployed on **Apache Tomcat**, **Render**, and **TiDB Cloud**).
 
+## Live Demo
+
+- **Web App:** https://vehicleservice-managment-system.onrender.com/customer_login.jsp
+
 ## Features
 
 - **Customer Authentication:** Registration and login (`customer_login.jsp`, `customer_register.jsp`, `customer_logout.jsp`)
